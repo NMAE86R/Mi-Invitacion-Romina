@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Bautizo &amp; 8 Años de Romina</title>
+<meta name="description" content="Te invitamos a celebrar el Bautizo y los 8 años de Romina" />
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Estilos propios -->
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ PANTALLA DE CARGA ============ -->
+<div id="loader" class="loader">
+  <div class="loader__glow"></div>
+  <canvas id="loader-canvas" class="loader__canvas" aria-hidden="true"></canvas>
+  <div class="loader__content">
+    <p class="loader__eyebrow">Con todo nuestro amor te invitamos a celebrar a</p>
+    <h1 class="loader__name" aria-label="Romina">
+      <span style="--i:0">R</span><span style="--i:1">o</span><span style="--i:2">m</span><span style="--i:3">i</span><span style="--i:4">n</span><span style="--i:5">a</span>
+    </h1>
+    <p class="loader__sub">Su Bautizo &amp; sus primeros 8 años</p>
+    <div class="loader__bar"><div class="loader__bar-fill" id="loader-fill"></div></div>
+  </div>
+</div>
+
+<!-- ============ CAPA DE FONDO ANIMADO (transición de color) ============ -->
+<div id="bg-layer" class="bg-layer" aria-hidden="true"></div>
+<canvas id="particle-canvas" class="particle-canvas" aria-hidden="true"></canvas>
+
+<!-- Indicador de progreso de lectura -->
+<div class="scroll-progress" aria-hidden="true"><div id="scroll-progress-fill" class="scroll-progress__fill"></div></div>
+
+<main id="main-content">
+
+  <!-- ======================================================= -->
+  <!-- SECCIÓN 1 — BAUTIZO -->
+  <!-- ======================================================= -->
+  <section id="bautizo" class="section section--bautizo">
+
+    <!-- ornamentos -->
+    <div class="rays" aria-hidden="true"></div>
+    <svg class="dove dove--1" viewBox="0 0 100 60" aria-hidden="true"><path d="M50 30 C 40 5, 5 10, 0 25 C 20 25, 30 32, 35 42 C 20 40, 5 45, 2 55 C 25 55, 45 50, 50 30 Z M50 30 C 60 5, 95 10, 100 25 C 80 25, 70 32, 65 42 C 80 40, 95 45, 98 55 C 75 55, 55 50, 50 30 Z" fill="currentColor"/></svg>
+    <svg class="dove dove--2" viewBox="0 0 100 60" aria-hidden="true"><path d="M50 30 C 40 5, 5 10, 0 25 C 20 25, 30 32, 35 42 C 20 40, 5 45, 2 55 C 25 55, 45 50, 50 30 Z M50 30 C 60 5, 95 10, 100 25 C 80 25, 70 32, 65 42 C 80 40, 95 45, 98 55 C 75 55, 55 50, 50 30 Z" fill="currentColor"/></svg>
+
+    <div class="container">
+
+      <!-- HERO -->
+      <div class="hero-wrap reveal" data-reveal>
+        <div class="glass-panel glass-panel--bautizo hero-panel text-center">
+          <span class="eyebrow"><i class="bi bi-droplet-half"></i> Con la bendición de Dios</span>
+          <h2 class="script-name">Romina</h2>
+          <p class="hero-title">celebra su Bautizo</p>
+          <div class="hero-divider" aria-hidden="true"><span></span><i class="bi bi-cross"></i><span></span></div>
+          <p class="hero-date">25 <span>de</span> Julio</p>
+          <p class="hero-time"><i class="bi bi-clock"></i> Misa · 1:00 p.m.</p>
+        </div>
+        <button class="scroll-cue" id="scrollCueBautizo" aria-label="Bajar para ver más">
+          <span>Desliza</span>
+          <i class="bi bi-chevron-down"></i>
+        </button>
+      </div>
+
+      <!-- FRASE -->
+      <div class="row justify-content-center reveal" data-reveal>
+        <div class="col-12 col-md-9 col-lg-7">
+          <div class="glass-panel glass-panel--bautizo verse-panel text-center">
+            <i class="bi bi-quote quote-icon"></i>
+            <p class="verse-text">Hoy recibo la bendición de Dios y la alegría de compartir este momento con quienes más amo.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- DETALLES -->
+      <div class="row g-4 justify-content-center reveal" data-reveal>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="glass-panel glass-panel--bautizo detail-card text-center h-100">
+            <i class="bi bi-calendar-heart detail-icon"></i>
+            <h3>Fecha</h3>
+            <p>Sábado 25 de Julio</p>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="glass-panel glass-panel--bautizo detail-card text-center h-100">
+            <i class="bi bi-clock-history detail-icon"></i>
+            <h3>Hora de la Misa</h3>
+            <p>1:00 de la tarde</p>
+          </div>
+        </div>
+      </div>
+
+    <!-- UBICACIÓN MISA -->
+    <div class="row justify-content-center reveal" data-reveal>
+        <div class="col-12 col-lg-9">
+            <div class="glass-panel glass-panel--bautizo location-card">
+                <div class="location-card__header">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <div>
+                        <span class="location-card__eyebrow">Ceremonia religiosa</span>
+                        <h3>Ubicación de la misa</h3>
+                    </div>
+                </div>
+                <p class="location-card__address">Catedral de San Buenaventura de Cuautitlán.<br></p>
+                        <div class="map-frame">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7514.048972779649!2d-99.17937889999999!3d19.6689607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f578250dcd8f%3A0x3c4fd49c0d875140!2sCatedral%20de%20San%20Buenaventura%20de%20Cuautitl%C3%A1n!5e0!3m2!1ses-419!2smx!4v1784160339587!5m2!1ses-419!2smx"
+                                loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                            </iframe>
+                        </div>
+                        <a class="btn-glass"
+                            href="https://www.google.com/maps/place/Catedral+de+San+Buenaventura+de+Cuautitl%C3%A1n/@19.6700114,-99.1812779,17z/data=!4m6!3m5!1s0x85d1f578250dcd8f:0x3c4fd49c0d875140!8m2!3d19.6689607!4d-99.1793789!16s%2Fg%2F11c5zkwl5x?entry=ttu&g_ep=EgoyMDI2MDcxMy4wIKXMDSoASAFQAw%3D%3D"
+                            target="_blank" rel="noopener">
+                            <i class="bi bi-signpost-2-fill"></i> Cómo llegar
+                        </a>
+                        </div>
+                        </div>
+                        </div>
+                        
+                        </div>
+                        </section>
+    
+    <!-- ======================================================= -->
+    <!-- PUENTE / TRANSICIÓN -->
+    <!-- ======================================================= -->
+    <section id="bridge" class="section section--bridge" data-transition>
+        <div class="container text-center">
+            <div class="bridge-content reveal" data-reveal>
+                <p class="bridge-text">Entre bendiciones, oraciones y el paso del tiempo…</p>
+                <div class="bridge-number" aria-hidden="true">
+                    <span>8</span>
+                </div>
+                <p class="bridge-text bridge-text--sm">…soplaré mis 8 velitas</p>
+                <i class="bi bi-chevron-double-down bridge-arrow"></i>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================================================= -->
+    <!-- SECCIÓN 2 — 8 AÑOS, TEMA INVIERNO MÁGICO (FROZEN) -->
+    <!-- ======================================================= -->
+    <section id="frozen" class="section section--frozen">
+    
+        <div class="aurora" aria-hidden="true"></div>
+        <div class="frost-corner frost-corner--tl" aria-hidden="true"></div>
+        <div class="frost-corner frost-corner--br" aria-hidden="true"></div>
+    
+        <div class="container">
+    
+            <!-- HERO -->
+            <div class="hero-wrap reveal" data-reveal>
+                <div class="glass-panel glass-panel--frozen hero-panel text-center">
+                    <span class="eyebrow eyebrow--ice"><i class="bi bi-snow2"></i> Un reino de hielo la espera</span>
+                    <h2 class="script-name script-name--ice">Romina</h2>
+                    <p class="hero-title hero-title--ice">cumple 8 años</p>
+                    <div class="hero-divider hero-divider--ice" aria-hidden="true"><span></span><i
+                            class="bi bi-snowflake"></i><span></span></div>
+                    <p class="hero-date hero-date--ice">25 <span>de</span> Julio</p>
+                    <p class="hero-time hero-time--ice"><i class="bi bi-cake2-fill"></i> Fiesta · 3:00 p.m.</p>
+                </div>
+            </div>
+    
+            <!-- CONTADOR -->
+            <div class="row justify-content-center reveal" data-reveal>
+                <div class="col-12 col-md-10 col-lg-8">
+                    <div class="glass-panel glass-panel--frozen countdown-panel text-center">
+                        <p class="countdown-label"><i class="bi bi-stars"></i> Faltan para la magia</p>
+                        <div class="countdown" id="countdown">
+                            <div class="countdown__item"><span id="cd-days">00</span><small>días</small></div>
+                            <div class="countdown__item"><span id="cd-hours">00</span><small>hrs</small></div>
+                            <div class="countdown__item"><span id="cd-min">00</span><small>min</small></div>
+                            <div class="countdown__item"><span id="cd-sec">00</span><small>seg</small></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- DETALLES -->
+            <div class="row g-4 justify-content-center reveal" data-reveal>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="glass-panel glass-panel--frozen detail-card detail-card--ice text-center h-100">
+                        <i class="bi bi-clock-fill detail-icon detail-icon--ice"></i>
+                        <h3>Comienza la fiesta</h3>
+                        <p>3:00 de la tarde</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="glass-panel glass-panel--frozen detail-card detail-card--ice text-center h-100">
+                        <i class="bi bi-person-heart detail-icon detail-icon--ice"></i>
+                        <h3>Mi Madrina</h3>
+                        <p>Leslie Vanessa Jiménez</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="glass-panel glass-panel--frozen detail-card detail-card--ice text-center h-100">
+                        <i class="bi bi-gift-fill detail-icon detail-icon--ice"></i>
+                        <h3>Un detalle</h3>
+                        <p>Si deseas obsequiarme un detalle, será bien recibido.</p>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- UBICACIÓN FIESTA -->
+            <div class="row justify-content-center reveal" data-reveal>
+                <div class="col-12 col-lg-9">
+                    <div class="glass-panel glass-panel--frozen location-card location-card--ice">
+                        <div class="location-card__header">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <div>
+                                <span class="location-card__eyebrow">Celebración</span>
+                                <h3>Ubicación de la Fiesta</h3>
+                            </div>
+                        </div>
+                        <p class="location-card__address">En casa de mis abuelitos.<br></p>
+                        <div class="map-frame">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6315.3363111852905!2d-99.19793228603673!3d19.749994513155205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d2207a205ff0df%3A0x14575ddecbf290d0!2sCda.%20Solar%2C%20Cuaxoxoca%2C%2054786%20Teoloyucan%2C%20M%C3%A9x.!5e0!3m2!1ses-419!2smx!4v1784160164746!5m2!1ses-419!2smx"
+                                loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                            </iframe>
+                        </div>
+                        <a class="btn-glass btn-glass--ice"
+                            href="https://www.google.com/maps/place/Cda.+Solar,+Cuaxoxoca,+54786+Teoloyucan,+M%C3%A9x./@19.7501857,-99.1957097,19.25z/data=!4m6!3m5!1s0x85d2207a205ff0df:0x14575ddecbf290d0!8m2!3d19.7502105!4d-99.1955331!16s%2Fg%2F11g61hnfc6?entry=ttu&g_ep=EgoyMDI2MDcxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank"
+                            rel="noopener">
+                            <i class="bi bi-signpost-2-fill"></i> Cómo llegar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+      <!-- GALERÍA DE FOTOS -->
+<div class="row justify-content-center mt-5 reveal" data-reveal>
+    <div class="col-12 text-center mb-4">
+        <div class="glass-panel glass-panel--frozen py-3">
+            <h2 class="script-name script-name--ice mb-2">Galería</h2>
+            <p class="mb-0">Algunos de mis momentos especiales...</p>
+        </div>
+    </div>
+
+    <div class="col-6 col-md-3 mb-4">
+        <div class="glass-panel glass-panel--frozen photo-card">
+            <img src="img1.jpeg" class="img-fluid rounded-4" alt="Foto 1">
+        </div>
+    </div>
+
+    <div class="col-6 col-md-3 mb-4">
+        <div class="glass-panel glass-panel--frozen photo-card">
+            <img src="img2.jpeg" class="img-fluid rounded-4" alt="Foto 2">
+        </div>
+    </div>
+
+</div>
+
+      <!-- FOOTER -->
+      <footer class="footer reveal" data-reveal>
+        <i class="bi bi-snowflake footer-icon"></i>
+        <p>Con cariño, esperamos celebrar junto a ti este día tan especial para mí.</p>
+        <span class="footer-signature">¡Nos vemos el 25 de Julio!</span>
+      </footer>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- Bootstrap Bundle JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
